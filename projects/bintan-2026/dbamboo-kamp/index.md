@@ -44,8 +44,9 @@ them with the owner, and hand them over with notes on how to keep them running.
 
 ## How the team worked
 
-The team met the owner on the first visit to D'Bamboo Kamp, toured the farm and
-discussed project ideas. It presented both tools in class twice, then returned
+On the first visit to D'Bamboo Kamp, the owner toured the farm with the team,
+and the team sat down with the owner to check what each tool needed to do. It
+presented both tools in class twice, then returned
 to the farm to show them to the owner. There, the team and the owner chose
 leaves together and tested the leaf checker on the farm's plants.
 
@@ -53,9 +54,10 @@ Each tool has a decision log that records what was decided with the owner, why,
 and which questions are still open for the owner.
 
 <div style="display:flex;flex-wrap:wrap;gap:12px;margin:1.5rem 0">
-  <figure style="flex:1 1 200px;margin:0"><img src="{{ '/assets/images/bintan/photos/thumbs/day8-bamboo-experiments.jpg' | relative_url }}" alt="An NUS student pointing at a wall screen showing a D'Bamboo Kamp results page, on a slide titled The sample groups differed by 16.3 points" loading="lazy" style="width:100%;border-radius:12px"><figcaption>Presenting results from Experiment</figcaption></figure>
-  <figure style="flex:1 1 200px;margin:0"><img src="{{ '/assets/images/bintan/photos/thumbs/day9-bamboo-1.jpg' | relative_url }}" alt="An NUS student showing a laptop to the owner of D'Bamboo Kamp at a round table in the restaurant, with a PBC student watching" loading="lazy" style="width:100%;border-radius:12px"><figcaption>Showing the project to the owner</figcaption></figure>
-  <figure style="flex:1 1 200px;margin:0"><img src="{{ '/assets/images/bintan/photos/thumbs/day9-bamboo-2.jpg' | relative_url }}" alt="The owner of D'Bamboo Kamp holding up a plant leaf in a bamboo-edged bed while an NUS student holds a phone ready" loading="lazy" style="width:100%;border-radius:12px"><figcaption>Choosing leaves to check with the owner</figcaption></figure>
+  <figure style="flex:1 1 260px;margin:0"><img src="{{ '/assets/images/bintan/photos/thumbs/day4-bamboo-kamp-project-ideas.jpg' | relative_url }}" alt="Students crowded around a small café table with the owner, looking at a phone together over cups of tea and a plate of fried tapioca" loading="lazy" style="width:100%;border-radius:12px"><figcaption>Checking the owner's requirements</figcaption></figure>
+  <figure style="flex:1 1 260px;margin:0"><img src="{{ '/assets/images/bintan/photos/thumbs/day8-bamboo-experiments.jpg' | relative_url }}" alt="An NUS student pointing at a wall screen showing a D'Bamboo Kamp results page, on a slide titled The sample groups differed by 16.3 points" loading="lazy" style="width:100%;border-radius:12px"><figcaption>Presenting results from Experiment</figcaption></figure>
+  <figure style="flex:1 1 260px;margin:0"><img src="{{ '/assets/images/bintan/photos/thumbs/day9-bamboo-1.jpg' | relative_url }}" alt="An NUS student showing a laptop to the owner of D'Bamboo Kamp at a round table in the restaurant, with a PBC student watching" loading="lazy" style="width:100%;border-radius:12px"><figcaption>Showing the project to the owner</figcaption></figure>
+  <figure style="flex:1 1 260px;margin:0"><img src="{{ '/assets/images/bintan/photos/thumbs/day9-bamboo-2.jpg' | relative_url }}" alt="The owner of D'Bamboo Kamp holding up a plant leaf in a bamboo-edged bed while an NUS student holds a phone ready" loading="lazy" style="width:100%;border-radius:12px"><figcaption>Choosing leaves to check with the owner</figcaption></figure>
 </div>
 
 <!--
