@@ -46,9 +46,9 @@ them with the owner, and hand them over with notes on how to keep them running.
 
 On the first visit to D'Bamboo Kamp, the owner toured the farm with the team,
 and the team sat down with the owner to check what each tool needed to do. It
-presented both tools in class twice, then returned
-to the farm to show them to the owner. There, the team and the owner chose
-leaves together and tested the leaf checker on the farm's plants.
+presented both tools in class twice, then returned to the farm to show them to
+the owner. There, the team and the owner chose leaves together and tested the
+leaf checker on the farm's plants.
 
 Each tool has a decision log that records what was decided with the owner, why,
 and which questions are still open for the owner.
@@ -132,7 +132,7 @@ check* is about 100 MB and is the only option for Other plants.
 
 **A first look, not a diagnosis.** The app first checks that the photo is sharp
 and well lit, then estimates how likely the leaf is to look healthy or
-stressed. It shows the chance that the photo contains no leaf separately. It
+stressed. It shows separately the chance that the photo contains no leaf. It
 describes only what is visible, and never names a disease or suggests a
 treatment.
 
@@ -149,9 +149,9 @@ photos from the farm.
 
 ## Project materials
 
-**Screenshots:** Experiment's use a fictional pineapple trial with mulch and
-without it. Cek Daun's check coffee leaf photos from the
-[RoCoLe collection](https://doi.org/10.17632/c5yvn32dzg.2) (Parraga-Alava et
+**Screenshots:** the Experiment screenshots use a fictional pineapple trial,
+with and without mulch. The Cek Daun screenshots check coffee leaf photos from
+the [RoCoLe collection](https://doi.org/10.17632/c5yvn32dzg.2) (Parraga-Alava et
 al., 2019, CC BY 4.0).
 
 **Experiment:** [the website](https://dbamboo-kamp.web-workspaces.workers.dev/about),
